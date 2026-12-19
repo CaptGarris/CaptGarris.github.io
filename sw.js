@@ -1,12 +1,12 @@
-const CACHE_NAME = "red-forge-mxtquyjg";
+const CACHE_NAME = "red-forge-mxtuvgbp";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./assets/index-C7k1Rhvx.css",
-  "./assets/index-CZ4MareW.js"
+  "./assets/index-B3NLE8VF.js",
+  "./assets/index-BhaTIhX-.css"
 ];
 
 self.addEventListener("install", (event) => {
